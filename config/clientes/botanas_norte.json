@@ -1,0 +1,9 @@
+{
+  "id_cliente": 3,
+  "codigo": "botanas_norte",
+  "nombre": "Botanas del Norte",
+  "activo": true,
+  "medios": ["tv", "impreso", "digital"],
+  "diccionario": "estandar",
+  "notas": "Cliente de botanas y sopas instantáneas."
+}

@@ -1,0 +1,9 @@
+{
+  "id_cliente": 1,
+  "codigo": "bebidas_aurora",
+  "nombre": "Bebidas Aurora",
+  "activo": true,
+  "medios": ["tv", "radio", "impreso", "digital"],
+  "diccionario": "estandar",
+  "notas": "Cliente de bebidas: solo se muestran productos no alcohólicos (las combinaciones alcohólicas vienen marcadas como excluidas en su catálogo)."
+}

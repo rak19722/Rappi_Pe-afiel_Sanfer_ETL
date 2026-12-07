@@ -1,0 +1,115 @@
+{
+  "_doc": "Configuración general. La contraseña NO va aquí: va en .env (variable indicada en db_url_env).",
+  "db_url_env": "ETL_DB_URL",
+  "db_url_default": "sqlite:///data/demo.db",
+  "carpetas": {
+    "entrada": "data/entrada",
+    "reportes": "data/reportes",
+    "clientes": "config/clientes"
+  },
+  "tolerancia_inversion": 0.01,
+  "columnas_producto": {
+    "Categoria": "categoria",
+    "Sector": "sector",
+    "SubSector": "subsector",
+    "Marca": "marca",
+    "Compañia": "compania",
+    "Submarca": "submarca",
+    "Producto": "producto"
+  },
+  "medios": {
+    "tv": {
+      "id_medio": 1,
+      "codigo": "TV",
+      "nombre": "Televisión",
+      "columnas": {
+        "Date": "fecha",
+        "Channel": "canal",
+        "Program": "programa",
+        "Tipo de Spot": "tipo_spot",
+        "Version": "version",
+        "Duration (Sec)": "duracion_seg",
+        "Inserciones": "inserciones",
+        "Inversion": "inversion"
+      },
+      "prefijos_rating": {
+        "Rtg% ": "rating_pct",
+        "Rtg (000) ": "rating_miles"
+      },
+      "requeridas": [
+        "fecha",
+        "marca",
+        "canal",
+        "inversion"
+      ]
+    },
+    "radio": {
+      "id_medio": 2,
+      "codigo": "RADIO",
+      "nombre": "Radio",
+      "columnas": {
+        "Date": "fecha",
+        "Estacion": "estacion",
+        "Localidad": "localidad",
+        "Campaña": "campana",
+        "Tipo de Spot": "tipo_spot",
+        "Version": "version",
+        "Cobertura": "cobertura",
+        "Inserciones": "inserciones",
+        "Duration (Sec)": "duracion_seg",
+        "Tarifa": "tarifa",
+        "Inversion": "inversion"
+      },
+      "requeridas": [
+        "fecha",
+        "marca",
+        "estacion",
+        "inversion"
+      ]
+    },
+    "impreso": {
+      "id_medio": 3,
+      "codigo": "IMPRESO",
+      "nombre": "Impreso",
+      "columnas": {
+        "Date": "fecha",
+        "Channel": "publicacion",
+        "Medio Impreso": "medio_impreso",
+        "Tipo de Spot": "tipo_spot",
+        "Inversion": "inversion"
+      },
+      "requeridas": [
+        "fecha",
+        "marca",
+        "publicacion",
+        "inversion"
+      ]
+    },
+    "digital": {
+      "id_medio": 4,
+      "codigo": "DIGITAL",
+      "nombre": "Digital",
+      "columnas": {
+        "Date": "fecha",
+        "Channel": "canal",
+        "Sitio Web": "sitio_web",
+        "Editor": "editor",
+        "Tipo de Spot": "tipo_spot",
+        "Dispositivo": "dispositivo",
+        "Pais": "pais",
+        "Campaña": "campana",
+        "Version": "version_texto",
+        "Impactos": "impacto",
+        "Inserciones": "inserciones",
+        "Inversion": "inversion",
+        "Valorizacion USD": "valorizacion_usd"
+      },
+      "requeridas": [
+        "fecha",
+        "marca",
+        "canal",
+        "inversion"
+      ]
+    }
+  }
+}

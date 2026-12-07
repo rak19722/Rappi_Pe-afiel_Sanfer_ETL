@@ -1,0 +1,9 @@
+{
+  "id_cliente": 2,
+  "codigo": "laboratorios_delta",
+  "nombre": "Laboratorios Delta",
+  "activo": true,
+  "medios": ["tv", "radio", "digital"],
+  "diccionario": "extendido",
+  "notas": "Excepción: usa DICCIONARIO_EXTENDIDO (grupo, subgrupo y reglas de competencia propias)."
+}
